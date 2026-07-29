@@ -1,0 +1,43 @@
+{
+  "name": "@relintio/svelte-agent",
+  "version": "1.0.0",
+  "description": "Official Svelte and SvelteKit WAF protection agent for Relintio.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "svelte",
+    "sveltekit",
+    "relintio",
+    "waf",
+    "security",
+    "bot-detection"
+  ],
+  "author": "Relintio Operations <operations@relintio.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@relintio/browser-core": "^1.0.0"
+  },
+  "peerDependencies": {
+    "svelte": "^4.0.0 || ^5.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Relintio/relintio-svelte-agent.git"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://relintio.com/docs/quickstart/svelte",
+  "bugs": {
+    "url": "https://github.com/Relintio/relintio-svelte-agent/issues"
+  }
+}
